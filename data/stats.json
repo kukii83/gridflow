@@ -1,0 +1,73 @@
+{
+  "raw_counts_nationwide": {
+    "substations": 1158,
+    "generators": 3199,
+    "lines": 1947
+  },
+  "params": {
+    "center": [
+      -7.2575,
+      112.7521
+    ],
+    "radius_km": 30,
+    "margin_km": 15,
+    "snap_km": 0.5,
+    "min_gen_mw": 20
+  },
+  "assumptions": {
+    "rating_mw_per_circuit": {
+      "70": 60,
+      "150": 200,
+      "230": 500,
+      "275": 700,
+      "500": 1500
+    },
+    "demand_factor": 0.5
+  },
+  "nodes": 74,
+  "nodes_by_role": {
+    "load": 50,
+    "source": 6,
+    "relay": 14,
+    "boundary": 4
+  },
+  "node_kinds": {
+    "substation": 57,
+    "generator": 6,
+    "junction": 11
+  },
+  "undirected_edges": 103,
+  "lines_by_voltage_kv": {
+    "150": 93,
+    "70": 8,
+    "500": 1
+  },
+  "line_capacity_mw": {
+    "min": 60.0,
+    "max": 3000.0,
+    "mean": 398.6
+  },
+  "endpoint_snapping": {
+    "spatial": 172,
+    "junction": 45,
+    "name": 5
+  },
+  "junction_nodes": 11,
+  "line_records_skipped": {
+    "outside": 1832,
+    "self_loop": 6,
+    "far_end": 4
+  },
+  "components_before_drop": [
+    74,
+    2
+  ],
+  "components_total": 2,
+  "nodes_dropped_disconnected": 2,
+  "imputed_demand_nodes": 7,
+  "total_supply_mw": 3629.2,
+  "total_demand_mw": 3475.0,
+  "baseline_max_flow_mw": 2451.2,
+  "baseline_served_pct": 70.5,
+  "nodes_inside_surabaya": 28
+}
