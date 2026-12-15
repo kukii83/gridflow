@@ -71,5 +71,5 @@ py -m streamlit run app.py
 <img width="1867" height="865" alt="image" src="https://github.com/user-attachments/assets/e3a5b9cc-c238-4e13-908c-be0c246dc43f" />
 
 ---
-## AI Usage Disclosure 
+### AI Usage Disclosure 
 https://share.gemini.google/6LMGldbO0S4Y
