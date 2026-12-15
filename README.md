@@ -69,3 +69,7 @@ py -m streamlit run app.py
 * **Setup:** Keep outages empty and set **Demand Multiplier** to `1.50`.
 * **Expected Result:** Total active demand scales `1.5x` (`5,212.5` MW) while max flow stays capped by network bottlenecks, increasing unmet demand and line loading.
 <img width="1867" height="865" alt="image" src="https://github.com/user-attachments/assets/e3a5b9cc-c238-4e13-908c-be0c246dc43f" />
+
+---
+## AI Usage Disclosure 
+https://share.gemini.google/6LMGldbO0S4Y
