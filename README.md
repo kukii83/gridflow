@@ -47,25 +47,25 @@ py -m streamlit run app.py
 
 ## Test Cases
 
-### 1: Baseline Max-Flow & Min-Cut
+### 1. Baseline Max-Flow & Min-Cut
 * **Setup:** Full study region, all voltage tiers (`70`, `150`, `500` kV), demand multiplier `1.00`, no disabled nodes or corridors.
 * **Expected Result:** Max deliverable flow is `2,451.2` MW against `3,475.0` MW total demand (`70.5%` served), with `11` min-cut bottleneck edges and `8` lines at `100%` utilization.
 <img width="1849" height="862" alt="image" src="https://github.com/user-attachments/assets/ac038d43-689c-41a3-a15b-49c7d55e773e" />
 
 
-### 2: Single Substation Outage ($N-1$)
+### 2. Single Substation Outage ($N-1$)
 * **Setup:** Disable `GITET Gresik [relay] (GI-0eb824578a)` with demand multiplier `1.00` and all voltage tiers active.
-* **Expected Result:** Max flow drops by `676.0` MW (to ~`1,775.2` MW), unmet demand rises by `+676.0` MW, the node appears disabled on the map, and min-cut edges shift.
+* **Expected Result:** Max flow drops by `676.0` MW (to `1,775.2` MW), unmet demand rises by `+676.0` MW, the node appears disabled on the map, and min-cut edges shift.
 <img width="1498" height="799" alt="image" src="https://github.com/user-attachments/assets/9621e09a-387f-46d8-8db0-c4d6d6d72db0" />
 
 
-### 3: Transmission Corridor Outage
+### 3. Transmission Corridor Outage
 * **Setup:** Disable an active transmission corridor (e.g., `GITET Gresik <-> GITET Krian`) with no disabled nodes.
 * **Expected Result:** The selected corridor renders as dashed grey (`DISABLED / INACTIVE`), flow reroutes along remaining paths, and max flow stays unchanged or drops if cut capacity decreases.
 <img width="1851" height="871" alt="image" src="https://github.com/user-attachments/assets/01f55ce1-7987-46ee-a9b7-2b53730da72a" />
 
 
-### 4: Demand Surge Stress Test
+### 4. Demand Surge Stress Test
 * **Setup:** Keep outages empty and set **Demand Multiplier** to `1.50`.
 * **Expected Result:** Total active demand scales `1.5x` (`5,212.5` MW) while max flow stays capped by network bottlenecks, increasing unmet demand and line loading.
 <img width="1867" height="865" alt="image" src="https://github.com/user-attachments/assets/e3a5b9cc-c238-4e13-908c-be0c246dc43f" />
