@@ -34,3 +34,13 @@ Max flow / min cut answers these.
 - **Data structure:** `networkx.DiGraph` for storage; the solver (`gridflow/flow.py`) uses its own array-based residual graph.
 - **Algorithms and complexity:** Dinic max flow O(V²E); min cut by BFS on the residual graph O(V+E); islanding by connected components O(V+E);
   N-1 ranking = one max flow per removed element. Validated against `networkx.maximum_flow` (`pytest`).
+
+## How to run 
+
+Download the files: `app.py` `graph.json` `Surabaya.geojson` `requirements.txt` and place them in one folder.
+
+then run: 
+```powershell
+py -m pip install -r requirements.txt
+py -m streamlit run app.py
+```
