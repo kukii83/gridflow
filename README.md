@@ -17,7 +17,7 @@ Max flow / min cut answers these.
 
 ## Data explanation
 - **Source:** Indonesia Power Map (`existing_substations.geojson`, `existing_generators.geojson`, `existing_transmission.geojson`;
-  derived from RUPTL 2025–2034 and OpenStreetMap geometry). Link and licence: [add from the site].
+  derived from RUPTL 2025–2034 and OpenStreetMap geometry). Link and licence: https://indonesiapowermap.com/#data
   Surabaya boundary (`data/Surabaya.geojson`): OpenStreetMap, ODbL.
 - **Size / format:** nationwide GeoJSON: 1,158 substations, 3,199 generators, 1,947 lines. Study area = 30 km around Surabaya (+15 km ring for boundary nodes).
 - **Fields used:** substation voltage, `capacity_mva`; generator `capacity_mw`, role, isolated flag; line `voltage_kv`, `circuits`, endpoints, geometry.
