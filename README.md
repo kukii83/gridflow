@@ -24,7 +24,7 @@ Max flow / min cut answers these.
 - **Cleaning** (`scripts/build_grid_graph.py`): spatial filter; keep utility-scale (≥20 MW), grid-connected generators; snap line ends to the nearest
   substation (500 m, then name match, else a junction node); merge duplicate parallel records; link generators without lines to the nearest substation;
   boundary nodes feed the super-source with the capacity of the lines crossing the study-area border; drop components disconnected from the main grid.
-- **Assumptions (not in the data, edit at the top of the script):** line rating per circuit (MW) by voltage: 70 kV = 60, 150 kV = 200, 275 kV = 700, 500 kV = 1500
+- **Assumptions:** line rating per circuit (MW) by voltage: 70 kV = 60, 150 kV = 200, 275 kV = 700, 500 kV = 1500
   [replace with a cited source]; demand = transformer MVA × 0.5. Results are transfer-capacity estimates, not AC load-flow.
 
 ## How the graph is implemented
