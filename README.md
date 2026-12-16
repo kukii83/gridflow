@@ -73,3 +73,5 @@ py -m streamlit run app.py
 ---
 ### AI Usage Disclosure 
 https://share.gemini.google/6LMGldbO0S4Y
+
+https://claude.ai/chat/a7ba1181-3d19-4348-8002-b194e1fe31f8
